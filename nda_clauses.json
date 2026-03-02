@@ -1,0 +1,38 @@
+[
+  {
+    "id": "definitions",
+    "text": "Confidential Information means all non-public business, technical, and financial information disclosed by the Disclosing Party."
+  },
+  {
+    "id": "obligations",
+    "text": "The Receiving Party shall not disclose or use the Confidential Information except for the agreed Purpose."
+  },
+  {
+    "id": "exclusions",
+    "text": "Confidential Information does not include information that is public, already known, or independently developed."
+  },
+  {
+    "id": "term",
+    "text": "This Agreement shall remain valid for the specified duration unless terminated earlier."
+  },
+  {
+    "id": "termination",
+    "text": "Upon termination, all confidential materials must be returned or destroyed."
+  },
+  {
+    "id": "jurisdiction",
+    "text": "This Agreement shall be governed by the laws of the specified jurisdiction."
+  },
+  {
+    "id": "non_compete",
+    "text": "The Receiving Party agrees not to compete directly using the confidential information."
+  },
+  {
+    "id": "non_solicit",
+    "text": "The Receiving Party agrees not to solicit employees or clients of the Disclosing Party."
+  },
+  {
+    "id": "ip",
+    "text": "All intellectual property remains the exclusive property of the Disclosing Party."
+  }
+]
