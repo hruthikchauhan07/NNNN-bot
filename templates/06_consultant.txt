@@ -1,0 +1,75 @@
+CONSULTANT NON-DISCLOSURE AGREEMENT
+
+This Consultant Non-Disclosure Agreement ("Agreement") is made effective as of {{effective_date}}, by and between:
+
+CLIENT:
+{{client_name}}, a {{client_entity_type}} with its principal office at {{client_address}} ("Client")
+
+CONSULTANT:
+{{consultant_name}}, an individual / {{consultant_entity_type}} located at {{consultant_address}} ("Consultant")
+
+RECITALS
+
+WHEREAS, the Client wishes to engage the Consultant to provide {{consulting_services_description}}; and
+
+WHEREAS, the Consultant may be exposed to confidential business information during the engagement.
+
+NOW, THEREFORE, the parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" means any non-public information disclosed by the Client, including:
+(a) Business plans, strategies, and projections;
+(b) Client lists, contacts, and relationship details;
+(c) Project plans, timelines, and deliverables;
+(d) Financial data, budgets, and cost structures;
+(e) Proprietary methodologies, processes, and systems;
+(f) Internal communications and meeting notes;
+(g) Any information clearly identified as confidential.
+
+2. CONSULTANT OBLIGATIONS
+
+2.1 The Consultant shall:
+(a) Keep all Confidential Information strictly confidential;
+(b) Use Confidential Information only for performing consulting services;
+(c) Not disclose Confidential Information to any third party;
+(d) Not use Confidential Information for personal benefit or competitive purposes;
+(e) Exercise the same degree of care to protect Client's information as the Consultant uses for its own confidential information.
+
+3. INTELLECTUAL PROPERTY
+
+3.1 All work product, deliverables, and materials created by the Consultant during the engagement using Confidential Information shall be the sole property of the Client.
+
+3.2 The Consultant retains ownership of pre-existing intellectual property and general knowledge/skills.
+
+4. NON-COMPETE (LIMITED)
+
+4.1 During the term of engagement and for {{non_compete_period}} thereafter, the Consultant agrees not to provide similar services to direct competitors of the Client within {{geographic_restriction}}.
+
+5. TERM
+
+5.1 This Agreement is effective from the Effective Date and continues for the duration of the consulting engagement plus {{confidentiality_period}} thereafter.
+
+6. RETURN OF MATERIALS
+
+6.1 Upon completion of the engagement or termination, the Consultant shall return all materials and delete all electronic copies of Confidential Information.
+
+7. GOVERNING LAW
+
+7.1 This Agreement shall be governed by the laws of the State of {{governing_law_state}}.
+
+IN WITNESS WHEREOF, the parties execute this Agreement.
+
+CLIENT:
+{{client_name}}
+
+By: ____________________________
+Name: {{client_signatory_name}}
+Title: {{client_signatory_title}}
+Date: {{client_signature_date}}
+
+CONSULTANT:
+{{consultant_name}}
+
+By: ____________________________
+Date: {{consultant_signature_date}}

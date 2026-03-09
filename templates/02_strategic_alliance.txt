@@ -1,0 +1,85 @@
+MULTILATERAL NON-DISCLOSURE AGREEMENT — STRATEGIC ALLIANCE
+
+This Multilateral Non-Disclosure Agreement ("Agreement") is made and entered into as of {{effective_date}}, by and among:
+
+PARTY 1: {{party_1_name}}, {{party_1_entity_type}}, {{party_1_address}}
+PARTY 2: {{party_2_name}}, {{party_2_entity_type}}, {{party_2_address}}
+PARTY 3: {{party_3_name}}, {{party_3_entity_type}}, {{party_3_address}}
+[Additional parties as applicable]
+
+(each a "Party" and collectively the "Parties")
+
+RECITALS
+
+WHEREAS, the Parties desire to form a strategic alliance for {{alliance_purpose}}; and
+
+WHEREAS, the alliance requires exchange of confidential information among all Parties.
+
+NOW, THEREFORE, the Parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" includes all proprietary or non-public information shared among the Parties for the strategic alliance, including but not limited to:
+(a) Strategic plans, business models, and market analyses;
+(b) Technology platforms, system integrations, and API specifications;
+(c) Customer data, market segments, and sales pipelines;
+(d) Financial terms, pricing arrangements, and revenue sharing models;
+(e) Joint marketing plans and co-branding strategies;
+(f) Operational processes, supply chain data, and logistics.
+
+2. INFORMATION SHARING PROTOCOL
+
+2.1 Bilateral Sharing. Confidential Information shared between two Parties remains bilateral and shall not be shared with other Parties without the Disclosing Party's written consent.
+
+2.2 Multilateral Sharing. Information designated for "Alliance Use" may be shared among all Parties subject to this Agreement.
+
+2.3 Classification. The Disclosing Party shall clearly mark information as either "Bilateral" or "Alliance Use" at the time of disclosure.
+
+3. NON-COMPETITION
+
+3.1 During the term of this Agreement, no Party shall use another Party's Confidential Information to directly compete with that Party in the market segments covered by the alliance.
+
+4. OBLIGATIONS
+
+4.1 Each Party shall:
+(a) Protect all Confidential Information with at least the same care as its own;
+(b) Restrict access to personnel involved in the alliance;
+(c) Not use Confidential Information outside the scope of the alliance;
+(d) Comply with all applicable laws regarding data protection and information security.
+
+5. TERM
+
+5.1 This Agreement is effective for {{agreement_duration}} from the Effective Date.
+5.2 Confidentiality obligations survive for {{confidentiality_period}}.
+
+6. WITHDRAWAL
+
+6.1 Any Party may withdraw with ninety (90) days' written notice. Surviving obligations continue per Section 5.2.
+
+7. GOVERNING LAW
+
+7.1 Governed by the laws of {{governing_law_jurisdiction}}.
+
+8. DISPUTE RESOLUTION
+
+8.1 Arbitration under {{arbitration_rules}} in {{arbitration_location}}.
+
+IN WITNESS WHEREOF, the Parties execute this Agreement.
+
+PARTY 1: {{party_1_name}}
+By: ____________________________
+Name: {{party_1_signatory_name}}
+Title: {{party_1_signatory_title}}
+Date: {{party_1_signature_date}}
+
+PARTY 2: {{party_2_name}}
+By: ____________________________
+Name: {{party_2_signatory_name}}
+Title: {{party_2_signatory_title}}
+Date: {{party_2_signature_date}}
+
+PARTY 3: {{party_3_name}}
+By: ____________________________
+Name: {{party_3_signatory_name}}
+Title: {{party_3_signatory_title}}
+Date: {{party_3_signature_date}}

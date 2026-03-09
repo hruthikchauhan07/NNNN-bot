@@ -1,0 +1,92 @@
+MUTUAL NON-DISCLOSURE AGREEMENT — MERGERS AND ACQUISITIONS
+
+This Mutual Non-Disclosure Agreement ("Agreement") is made effective as of {{effective_date}}, by and between:
+
+PARTY A:
+{{party_a_name}}, a {{party_a_entity_type}} organized under the laws of {{party_a_state}}, with offices at {{party_a_address}} ("Party A")
+
+PARTY B:
+{{party_b_name}}, a {{party_b_entity_type}} organized under the laws of {{party_b_state}}, with offices at {{party_b_address}} ("Party B")
+
+RECITALS
+
+WHEREAS, the Parties are exploring a potential business combination, merger, acquisition, or similar transaction ("Proposed Transaction"); and
+
+WHEREAS, each Party will disclose confidential business, financial, and operational information for the purpose of evaluating the Proposed Transaction.
+
+NOW, THEREFORE, the Parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" includes:
+(a) Financial statements, tax returns, and audit reports;
+(b) Valuation data, projections, and financial models;
+(c) Customer contracts, revenue data, and accounts receivable/payable;
+(d) Employee records, compensation structures, and benefit plans;
+(e) Intellectual property registrations, trade secrets, and litigation history;
+(f) Real estate holdings, lease agreements, and asset inventories;
+(g) Corporate governance documents, board minutes, and shareholder data;
+(h) Insurance policies, licenses, and regulatory compliance records;
+(i) Environmental assessments and liabilities;
+(j) The existence and nature of discussions regarding the Proposed Transaction.
+
+2. STANDSTILL PROVISION
+
+2.1 For a period of {{standstill_period}} from the Effective Date, neither Party shall, without the prior written consent of the other Party:
+(a) Acquire or propose to acquire any voting securities or assets of the other Party;
+(b) Seek or propose to influence or control the management or policies of the other Party;
+(c) Make any public announcement regarding the Proposed Transaction.
+
+3. NON-DISCLOSURE OBLIGATIONS
+
+3.1 Each Party agrees to:
+(a) Maintain strict confidentiality of all Confidential Information;
+(b) Use Confidential Information solely for evaluating the Proposed Transaction;
+(c) Restrict access to authorized representatives who have signed separate confidentiality acknowledgments;
+(d) Not contact the other Party's employees, customers, or suppliers regarding the Proposed Transaction without prior written consent.
+
+4. NON-SOLICITATION
+
+4.1 For {{non_solicitation_period}} following termination, neither Party shall solicit or hire employees of the other Party who were identified through the due diligence process.
+
+5. REQUIRED DISCLOSURES
+
+5.1 If legally compelled to disclose Confidential Information, the Receiving Party shall:
+(a) Provide prompt written notice to the Disclosing Party;
+(b) Cooperate in obtaining a protective order;
+(c) Disclose only the minimum information legally required.
+
+6. TERM
+
+6.1 This Agreement shall be effective for {{agreement_duration}} from the Effective Date.
+6.2 All obligations survive for {{confidentiality_period}} following termination.
+
+7. RETURN/DESTRUCTION
+
+7.1 Upon request or expiration, each Party shall destroy all Confidential Information and certify destruction in writing, except for copies retained pursuant to legal or regulatory requirements.
+
+8. GOVERNING LAW
+
+8.1 This Agreement shall be governed by the laws of the State of {{governing_law_state}}, specifically the State of Delaware.
+
+9. REMEDIES
+
+9.1 Money damages would be inadequate for breach. Each Party is entitled to equitable relief including injunction.
+
+IN WITNESS WHEREOF, the Parties execute this Agreement.
+
+PARTY A:
+{{party_a_name}}
+
+By: ____________________________
+Name: {{party_a_signatory_name}}
+Title: {{party_a_signatory_title}}
+Date: {{party_a_signature_date}}
+
+PARTY B:
+{{party_b_name}}
+
+By: ____________________________
+Name: {{party_b_signatory_name}}
+Title: {{party_b_signatory_title}}
+Date: {{party_b_signature_date}}

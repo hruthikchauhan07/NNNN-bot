@@ -1,0 +1,74 @@
+MUTUAL NON-DISCLOSURE AGREEMENT — JOINT VENTURE
+
+This Mutual Non-Disclosure Agreement ("Agreement") is made effective as of {{effective_date}}, by and between:
+
+PARTY A:
+{{party_a_name}}, a {{party_a_entity_type}} with its principal place of business at {{party_a_address}} ("Party A")
+
+PARTY B:
+{{party_b_name}}, a {{party_b_entity_type}} with its principal place of business at {{party_b_address}} ("Party B")
+
+RECITALS
+
+WHEREAS, the Parties contemplate entering into a joint venture arrangement regarding {{joint_venture_purpose}}; and
+
+WHEREAS, both Parties will need to exchange confidential business, technical, and financial information.
+
+NOW, THEREFORE, the Parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" means all proprietary, technical, financial, and business information exchanged in connection with the contemplated joint venture, including:
+(a) Joint venture plans, projections, and feasibility studies;
+(b) Proprietary technology, manufacturing processes, and designs;
+(c) Financial models, investment structures, and capital requirements;
+(d) Market analyses, customer databases, and distribution networks;
+(e) Regulatory submissions, compliance data, and governmental filings;
+(f) Personnel information and organizational structures.
+
+2. JOINT VENTURE SPECIFIC PROVISIONS
+
+2.1 Pre-Existing IP. Each Party retains full ownership of all intellectual property it owned prior to this Agreement.
+
+2.2 Jointly Developed IP. Any intellectual property jointly developed during the evaluation phase shall be jointly owned unless otherwise agreed in a separate written agreement.
+
+2.3 Exclusivity. During the term of this Agreement, neither Party shall enter into discussions with third parties regarding a similar joint venture without the other Party's written consent.
+
+3. NON-DISCLOSURE OBLIGATIONS
+
+3.1 Each Party shall:
+(a) Maintain all Confidential Information in strict confidence;
+(b) Use Confidential Information solely for evaluating the joint venture;
+(c) Restrict disclosure to authorized personnel bound by written confidentiality agreements;
+(d) Not reverse-engineer any products or technology disclosed under this Agreement.
+
+4. TERM
+
+4.1 Effective for {{agreement_duration}} from the Effective Date.
+4.2 Confidentiality obligations survive for {{confidentiality_period}}.
+
+5. RETURN OF INFORMATION
+
+5.1 Upon termination, each Party shall return or destroy all Confidential Information and confirm in writing.
+
+6. GOVERNING LAW
+
+6.1 Governed by the laws of {{governing_law_state}}.
+
+7. DISPUTE RESOLUTION
+
+7.1 Disputes shall be resolved first by negotiation, then mediation, and finally binding arbitration.
+
+IN WITNESS WHEREOF, the Parties execute this Agreement.
+
+PARTY A: {{party_a_name}}
+By: ____________________________
+Name: {{party_a_signatory_name}}
+Title: {{party_a_signatory_title}}
+Date: {{party_a_signature_date}}
+
+PARTY B: {{party_b_name}}
+By: ____________________________
+Name: {{party_b_signatory_name}}
+Title: {{party_b_signatory_title}}
+Date: {{party_b_signature_date}}

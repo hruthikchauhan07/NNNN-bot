@@ -1,0 +1,78 @@
+MUTUAL NON-DISCLOSURE AGREEMENT — INTERNATIONAL BUSINESS
+
+This Mutual Non-Disclosure Agreement ("Agreement") is made effective as of {{effective_date}}, by and between:
+
+PARTY A:
+{{party_a_name}}, a company organized under the laws of {{party_a_country}}, with registered offices at {{party_a_address}} ("Party A")
+
+PARTY B:
+{{party_b_name}}, a company organized under the laws of {{party_b_country}}, with registered offices at {{party_b_address}} ("Party B")
+
+RECITALS
+
+WHEREAS, the Parties, operating in different jurisdictions, wish to explore a potential business relationship regarding {{business_purpose}}; and
+
+WHEREAS, both Parties will exchange confidential business and technical information across international borders.
+
+NOW, THEREFORE, the Parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" includes all non-public information exchanged between the Parties, including:
+(a) Business strategies, market data, and competitive analyses;
+(b) Financial records, projections, and valuation data;
+(c) Technical specifications, patents, and proprietary technology;
+(d) Customer relationships and distribution channels;
+(e) Regulatory information and governmental approvals specific to each jurisdiction;
+(f) Cross-border operational plans and logistics.
+
+2. INTERNATIONAL DATA TRANSFER
+
+2.1 The Parties acknowledge that Confidential Information may be transferred across international borders. Each Party agrees to comply with all applicable data protection and privacy laws, including:
+(a) European Union General Data Protection Regulation (GDPR) for EU-originating data;
+(b) United Kingdom Data Protection Act 2018 for UK-originating data;
+(c) Any other applicable national or regional data protection laws.
+
+2.2 Where required, the Parties shall enter into Standard Contractual Clauses (SCCs) or other approved data transfer mechanisms.
+
+3. OBLIGATIONS
+
+3.1 Each Party shall:
+(a) Maintain Confidential Information with the highest standard of care;
+(b) Use it solely for evaluating the potential business relationship;
+(c) Not disclose it without prior written consent;
+(d) Comply with export control laws and regulations of both jurisdictions;
+(e) Not transfer Confidential Information to sanctioned countries or entities.
+
+4. EXPORT CONTROLS
+
+4.1 Each Party acknowledges that Confidential Information may be subject to export control laws and regulations. Neither Party shall export or re-export Confidential Information in violation of applicable export control laws.
+
+5. TERM
+
+5.1 This Agreement is effective for {{agreement_duration}} from the Effective Date.
+5.2 Confidentiality obligations survive for {{confidentiality_period}}.
+
+6. GOVERNING LAW AND JURISDICTION
+
+6.1 This Agreement shall be governed by the laws of {{governing_law_jurisdiction}}.
+
+6.2 Any dispute arising from this Agreement shall be resolved by arbitration under the rules of the International Chamber of Commerce (ICC) in {{arbitration_city}}.
+
+7. LANGUAGE
+
+7.1 This Agreement is executed in the English language. If translated, the English version shall prevail.
+
+IN WITNESS WHEREOF, the Parties execute this Agreement.
+
+PARTY A: {{party_a_name}}
+By: ____________________________
+Name: {{party_a_signatory_name}}
+Title: {{party_a_signatory_title}}
+Date: {{party_a_signature_date}}
+
+PARTY B: {{party_b_name}}
+By: ____________________________
+Name: {{party_b_signatory_name}}
+Title: {{party_b_signatory_title}}
+Date: {{party_b_signature_date}}

@@ -1,0 +1,67 @@
+MUTUAL NON-DISCLOSURE AGREEMENT — REAL ESTATE TRANSACTION
+
+This Mutual Non-Disclosure Agreement ("Agreement") is made as of {{effective_date}}, by and between:
+
+PARTY A:
+{{party_a_name}}, {{party_a_entity_type}}, with offices at {{party_a_address}} ("Party A")
+
+PARTY B:
+{{party_b_name}}, {{party_b_entity_type}}, with offices at {{party_b_address}} ("Party B")
+
+RECITALS
+
+WHEREAS, the Parties are exploring a potential real estate transaction involving {{property_description}}; and
+
+WHEREAS, each Party will disclose confidential information relating to properties, financial terms, and business conditions.
+
+NOW, THEREFORE, the Parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" includes:
+(a) Property details, appraisals, and inspection reports;
+(b) Purchase/sale terms, pricing, and financing structures;
+(c) Tenant information, lease agreements, and occupancy data;
+(d) Environmental assessments and zoning information;
+(e) Development plans, architectural drawings, and permits;
+(f) Financial statements and tax records related to the property;
+(g) Title reports, surveys, and encumbrances.
+
+2. OBLIGATIONS
+
+2.1 Each Party shall:
+(a) Maintain Confidential Information in strict confidence;
+(b) Use information solely for evaluating the transaction;
+(c) Not disclose to third parties except authorized advisors, attorneys, lenders, and inspectors;
+(d) Ensure all permitted recipients are bound by confidentiality.
+
+3. PROPERTY ACCESS
+
+3.1 Any physical access to the property for due diligence shall be coordinated in advance and subject to reasonable conditions set by the property owner.
+
+4. TERM
+
+4.1 This Agreement is effective for {{agreement_duration}} from the Effective Date.
+4.2 Confidentiality obligations survive for {{confidentiality_period}}.
+
+5. NO OBLIGATION
+
+5.1 Neither Party is obligated to complete any transaction.
+
+6. GOVERNING LAW
+
+6.1 Governed by the laws of the State of {{governing_law_state}}.
+
+IN WITNESS WHEREOF, the Parties execute this Agreement.
+
+PARTY A: {{party_a_name}}
+By: ____________________________
+Name: {{party_a_signatory_name}}
+Title: {{party_a_signatory_title}}
+Date: {{party_a_signature_date}}
+
+PARTY B: {{party_b_name}}
+By: ____________________________
+Name: {{party_b_signatory_name}}
+Title: {{party_b_signatory_title}}
+Date: {{party_b_signature_date}}

@@ -1,0 +1,78 @@
+STARTUP INVESTOR NON-DISCLOSURE AGREEMENT
+
+This Non-Disclosure Agreement ("Agreement") is made effective as of {{effective_date}}, by and between:
+
+COMPANY:
+{{company_name}}, a {{company_entity_type}} incorporated in the State of {{company_state}}, with offices at {{company_address}} ("Company")
+
+POTENTIAL INVESTOR:
+{{investor_name}}, a {{investor_entity_type}} with offices at {{investor_address}} ("Potential Investor")
+
+RECITALS
+
+WHEREAS, the Company is seeking potential investment and financing; and
+
+WHEREAS, the Company will disclose confidential information about its business, technology, financial position, and growth plans for the purpose of the Potential Investor's evaluation of a potential investment opportunity.
+
+NOW, THEREFORE, the parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" includes:
+(a) Business plans, pitch decks, and executive summaries;
+(b) Financial statements, projections, cap tables, and valuation data;
+(c) Product roadmaps, technology descriptions, and IP portfolio;
+(d) Customer metrics, revenue data, and growth statistics;
+(e) Team information, compensation structures, and equity allocation;
+(f) Market analysis, competitive landscape, and strategic plans;
+(g) Term sheets, investment proposals, and deal structures;
+(h) Any information provided during due diligence.
+
+2. OBLIGATIONS
+
+2.1 The Potential Investor agrees to:
+(a) Maintain Confidential Information in strict confidence;
+(b) Use Confidential Information solely for evaluating the investment opportunity;
+(c) Not disclose the existence of investment discussions to third parties;
+(d) Not use Confidential Information to compete with the Company;
+(e) Limit disclosure to partners, associates, and advisors bound by similar confidentiality obligations.
+
+3. EXCEPTIONS
+
+3.1 This Agreement does not restrict the Potential Investor from:
+(a) Investing in companies that may compete with the Company, provided no Confidential Information is used;
+(b) Engaging in its normal investment evaluation activities;
+(c) Disclosing information required by law or regulatory authority.
+
+4. NO OBLIGATION TO INVEST
+
+4.1 Nothing in this Agreement obligates the Potential Investor to make any investment or enter into any transaction with the Company.
+
+4.2 Nothing in this Agreement obligates the Company to accept any investment from the Potential Investor.
+
+5. TERM
+
+5.1 This Agreement shall remain in effect for {{agreement_duration}} from the Effective Date.
+5.2 Confidentiality obligations survive for {{confidentiality_period}} after termination.
+
+6. GOVERNING LAW
+
+6.1 This Agreement shall be governed by the laws of the State of {{governing_law_state}}.
+
+IN WITNESS WHEREOF, the parties execute this Agreement.
+
+COMPANY:
+{{company_name}}
+
+By: ____________________________
+Name: {{company_signatory_name}}
+Title: {{company_signatory_title}}
+Date: {{company_signature_date}}
+
+POTENTIAL INVESTOR:
+{{investor_name}}
+
+By: ____________________________
+Name: {{investor_signatory_name}}
+Title: {{investor_signatory_title}}
+Date: {{investor_signature_date}}

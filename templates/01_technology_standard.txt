@@ -1,0 +1,94 @@
+NON-DISCLOSURE AGREEMENT (UNILATERAL)
+
+This Non-Disclosure Agreement ("Agreement") is made and entered into as of {{effective_date}} ("Effective Date"), by and between:
+
+DISCLOSING PARTY:
+{{disclosing_party_name}}, a {{disclosing_party_entity_type}} organized under the laws of {{disclosing_party_state}}, with its principal place of business at {{disclosing_party_address}} ("Disclosing Party")
+
+RECEIVING PARTY:
+{{receiving_party_name}}, a {{receiving_party_entity_type}} organized under the laws of {{receiving_party_state}}, with its principal place of business at {{receiving_party_address}} ("Receiving Party")
+
+RECITALS
+
+WHEREAS, the Disclosing Party possesses certain confidential and proprietary information relating to its technology, software, algorithms, source code, technical specifications, and business operations ("Confidential Information"); and
+
+WHEREAS, the Receiving Party desires to receive certain Confidential Information for the purpose of {{purpose_of_disclosure}} ("Permitted Purpose"); and
+
+WHEREAS, the Disclosing Party is willing to disclose such Confidential Information subject to the terms and conditions set forth herein.
+
+NOW, THEREFORE, in consideration of the mutual covenants and agreements contained herein, the parties agree as follows:
+
+1. DEFINITION OF CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" means any and all non-public technical, business, financial, or other information disclosed by the Disclosing Party to the Receiving Party, whether disclosed orally, in writing, electronically, or by any other means, including but not limited to:
+
+(a) Software, source code, object code, algorithms, data structures, and programming techniques;
+(b) Technical specifications, designs, drawings, and engineering data;
+(c) Business plans, strategies, marketing plans, and financial projections;
+(d) Customer lists, vendor information, and pricing data;
+(e) Trade secrets, inventions, and know-how;
+(f) Any other information designated as "Confidential" or "Proprietary" at the time of disclosure.
+
+1.2 Confidential Information does not include information that:
+(a) Is or becomes publicly available through no fault of the Receiving Party;
+(b) Was known to the Receiving Party prior to disclosure by the Disclosing Party;
+(c) Is independently developed by the Receiving Party without use of the Confidential Information;
+(d) Is rightfully received from a third party without restriction on disclosure.
+
+2. OBLIGATIONS OF RECEIVING PARTY
+
+2.1 The Receiving Party agrees to:
+(a) Hold the Confidential Information in strict confidence;
+(b) Not disclose the Confidential Information to any third party without the prior written consent of the Disclosing Party;
+(c) Use the Confidential Information solely for the Permitted Purpose;
+(d) Protect the Confidential Information with at least the same degree of care as it protects its own confidential information, but in no event less than reasonable care;
+(e) Limit access to the Confidential Information to those employees, agents, or contractors who have a need to know and who are bound by confidentiality obligations no less restrictive than those contained herein.
+
+3. TERM AND TERMINATION
+
+3.1 This Agreement shall remain in effect for a period of {{agreement_duration}} from the Effective Date, unless earlier terminated by either party upon thirty (30) days' written notice.
+
+3.2 The obligations of confidentiality shall survive termination of this Agreement for a period of {{confidentiality_period}} from the date of disclosure.
+
+4. RETURN OF MATERIALS
+
+4.1 Upon termination of this Agreement or upon written request by the Disclosing Party, the Receiving Party shall promptly return or destroy all copies of the Confidential Information in its possession and certify such return or destruction in writing.
+
+5. NO LICENSE
+
+5.1 Nothing in this Agreement grants the Receiving Party any license or right to use the Confidential Information except as expressly set forth herein.
+
+6. REMEDIES
+
+6.1 The Receiving Party acknowledges that any breach of this Agreement may cause irreparable harm to the Disclosing Party for which monetary damages would be inadequate. The Disclosing Party shall be entitled to seek equitable relief, including injunction and specific performance, in addition to all other remedies available at law or in equity.
+
+7. GOVERNING LAW
+
+7.1 This Agreement shall be governed by and construed in accordance with the laws of the State of {{governing_law_state}}, without regard to its conflict of laws principles.
+
+7.2 Any dispute arising out of or relating to this Agreement shall be subject to the exclusive jurisdiction of the courts located in {{jurisdiction_county}}, {{governing_law_state}}.
+
+8. MISCELLANEOUS
+
+8.1 This Agreement constitutes the entire agreement between the parties with respect to the subject matter hereof.
+8.2 This Agreement may not be amended except by a written instrument signed by both parties.
+8.3 If any provision of this Agreement is found to be unenforceable, the remaining provisions shall remain in full force and effect.
+8.4 This Agreement may be executed in counterparts, each of which shall be deemed an original.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+DISCLOSING PARTY:
+{{disclosing_party_name}}
+
+By: ____________________________
+Name: {{disclosing_party_signatory_name}}
+Title: {{disclosing_party_signatory_title}}
+Date: {{disclosing_party_signature_date}}
+
+RECEIVING PARTY:
+{{receiving_party_name}}
+
+By: ____________________________
+Name: {{receiving_party_signatory_name}}
+Title: {{receiving_party_signatory_title}}
+Date: {{receiving_party_signature_date}}

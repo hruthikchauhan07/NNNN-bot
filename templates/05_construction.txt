@@ -1,0 +1,70 @@
+MULTILATERAL NON-DISCLOSURE AGREEMENT — CONSTRUCTION AND ENGINEERING PROJECT
+
+This Multilateral Non-Disclosure Agreement ("Agreement") is made effective as of {{effective_date}}, by and among:
+
+PROJECT OWNER: {{owner_name}}, {{owner_entity_type}}, {{owner_address}}
+GENERAL CONTRACTOR: {{gc_name}}, {{gc_entity_type}}, {{gc_address}}
+ARCHITECT/ENGINEER: {{architect_name}}, {{architect_entity_type}}, {{architect_address}}
+[Additional subcontractors, consultants as applicable]
+
+RECITALS
+
+WHEREAS, the Parties are involved in the design, engineering, and/or construction of {{project_description}} located at {{project_location}} ("Project"); and
+
+WHEREAS, each Party may share proprietary technical, financial, and operational information.
+
+NOW, THEREFORE, the Parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" includes:
+(a) Architectural and engineering plans, designs, and specifications;
+(b) Project budgets, cost estimates, and financial models;
+(c) Construction methods, scheduling, and logistics;
+(d) Environmental and geotechnical reports;
+(e) Permitting documents and regulatory submissions;
+(f) Safety records and incident reports;
+(g) Proprietary construction techniques and trade secrets;
+(h) Bidding documents and subcontractor proposals.
+
+2. OBLIGATIONS
+
+2.1 Each Party shall:
+(a) Keep Confidential Information strictly confidential;
+(b) Use it only for the Project;
+(c) Not share with competing contractors or bidders;
+(d) Restrict access to authorized project personnel.
+
+3. PROJECT-SPECIFIC PROVISIONS
+
+3.1 Plans and Designs. Architectural and engineering designs remain the intellectual property of the originating firm and may not be reused without written permission.
+
+3.2 Safety Information. Safety-critical information may be shared as required by OSHA regulations and local safety requirements regardless of confidentiality.
+
+4. TERM
+
+4.1 Effective for the duration of the Project plus {{confidentiality_period}}.
+
+5. GOVERNING LAW
+
+5.1 Governed by the laws of the State of {{governing_law_state}}.
+
+IN WITNESS WHEREOF, the Parties execute this Agreement.
+
+PROJECT OWNER: {{owner_name}}
+By: ____________________________
+Name: {{owner_signatory_name}}
+Title: {{owner_signatory_title}}
+Date: {{owner_signature_date}}
+
+GENERAL CONTRACTOR: {{gc_name}}
+By: ____________________________
+Name: {{gc_signatory_name}}
+Title: {{gc_signatory_title}}
+Date: {{gc_signature_date}}
+
+ARCHITECT/ENGINEER: {{architect_name}}
+By: ____________________________
+Name: {{architect_signatory_name}}
+Title: {{architect_signatory_title}}
+Date: {{architect_signature_date}}

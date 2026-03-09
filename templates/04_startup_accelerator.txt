@@ -1,0 +1,75 @@
+MULTILATERAL NON-DISCLOSURE AGREEMENT — STARTUP ACCELERATOR / INCUBATOR
+
+This Multilateral Non-Disclosure Agreement ("Agreement") is made effective as of {{effective_date}}, by and among:
+
+ACCELERATOR/INCUBATOR: {{accelerator_name}}, {{accelerator_address}}
+STARTUP 1: {{startup_1_name}}, {{startup_1_address}}
+STARTUP 2: {{startup_2_name}}, {{startup_2_address}}
+MENTOR(S): {{mentor_name}}, {{mentor_address}}
+[Additional parties as applicable]
+
+RECITALS
+
+WHEREAS, the Parties are participating in the {{program_name}} accelerator/incubator program; and
+
+WHEREAS, participation in the program requires sharing business ideas, technical implementations, and proprietary information among participants, mentors, and program organizers.
+
+NOW, THEREFORE, the Parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" includes all non-public information shared during the program, including:
+(a) Business ideas, concepts, and plans;
+(b) Product prototypes, demos, and technical implementations;
+(c) Financial projections, funding status, and cap table information;
+(d) Customer data, market research, and competitive analyses;
+(e) Pitch presentations and investor communications;
+(f) Feedback, evaluations, and mentoring advice.
+
+2. SPECIAL PROVISIONS
+
+2.1 Idea Protection. Each Party acknowledges that multiple startups may be working on similar ideas. No Party shall claim ownership of another Party's business concept based on information learned during the program.
+
+2.2 Mentors. Mentors may provide advice to multiple startups, including competitors. Mentors agree not to share one startup's Confidential Information with another startup.
+
+2.3 Demo Day. Information presented at Demo Day or similar public events is not considered Confidential unless explicitly stated.
+
+3. OBLIGATIONS
+
+3.1 Each Party shall:
+(a) Keep Confidential Information strictly confidential;
+(b) Not use another Party's information for competitive advantage;
+(c) Not solicit or recruit another startup's team members during the program and for {{non_solicitation_period}} thereafter;
+(d) Not invest in competing ventures based on Confidential Information without disclosure and consent.
+
+4. TERM
+
+4.1 This Agreement is effective for the duration of the program plus {{confidentiality_period}}.
+
+5. GOVERNING LAW
+
+5.1 Governed by the laws of {{governing_law_state}}.
+
+IN WITNESS WHEREOF, the Parties execute this Agreement.
+
+ACCELERATOR: {{accelerator_name}}
+By: ____________________________
+Name: {{accelerator_signatory_name}}
+Title: {{accelerator_signatory_title}}
+Date: {{accelerator_signature_date}}
+
+STARTUP 1: {{startup_1_name}}
+By: ____________________________
+Name: {{startup_1_signatory_name}}
+Title: {{startup_1_signatory_title}}
+Date: {{startup_1_signature_date}}
+
+STARTUP 2: {{startup_2_name}}
+By: ____________________________
+Name: {{startup_2_signatory_name}}
+Title: {{startup_2_signatory_title}}
+Date: {{startup_2_signature_date}}
+
+MENTOR: {{mentor_name}}
+By: ____________________________
+Date: {{mentor_signature_date}}

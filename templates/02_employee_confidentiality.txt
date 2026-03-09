@@ -1,0 +1,99 @@
+EMPLOYEE NON-DISCLOSURE AND CONFIDENTIALITY AGREEMENT
+
+This Employee Non-Disclosure and Confidentiality Agreement ("Agreement") is entered into as of {{effective_date}} ("Effective Date"), by and between:
+
+EMPLOYER:
+{{employer_name}}, a {{employer_entity_type}} organized under the laws of {{employer_state}}, with its principal place of business at {{employer_address}} ("Employer" or "Company")
+
+EMPLOYEE:
+{{employee_name}}, an individual residing at {{employee_address}} ("Employee")
+
+RECITALS
+
+WHEREAS, Employee is employed by or is about to be employed by the Company; and
+
+WHEREAS, during the course of Employee's employment, Employee may have access to and become acquainted with Confidential Information belonging to the Company; and
+
+WHEREAS, the Company desires to protect its Confidential Information and trade secrets.
+
+NOW, THEREFORE, in consideration of Employee's employment or continued employment and other good and valuable consideration, the parties agree as follows:
+
+1. DEFINITION OF CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" means all information related to the Company's business that is not generally known to the public, including but not limited to:
+
+(a) Trade secrets, inventions, patents, copyrights, and intellectual property;
+(b) Business strategies, marketing plans, and financial data;
+(c) Customer and client lists, contact information, and preferences;
+(d) Employee records and compensation data;
+(e) Product designs, specifications, and manufacturing processes;
+(f) Software, databases, and proprietary technology;
+(g) Vendor and supplier information and pricing;
+(h) Research and development projects;
+(i) Any documents marked "Confidential," "Proprietary," or similar designation.
+
+2. EMPLOYEE OBLIGATIONS
+
+2.1 Non-Disclosure. Employee shall not, during or after employment, disclose, publish, or otherwise reveal any Confidential Information to any third party except as required in the performance of Employee's duties.
+
+2.2 Non-Use. Employee shall not use Confidential Information for any purpose other than the performance of Employee's duties for the Company.
+
+2.3 Protection. Employee shall take all reasonable precautions to prevent unauthorized disclosure or use of Confidential Information.
+
+2.4 Third-Party Information. Employee acknowledges that the Company may receive confidential information from third parties. Employee agrees to treat such information as Confidential Information under this Agreement.
+
+3. OWNERSHIP OF WORK PRODUCT
+
+3.1 All inventions, discoveries, designs, developments, improvements, copyrightable works, and trade secrets conceived, made, or discovered by Employee during employment and related to the Company's business shall be the exclusive property of the Company.
+
+3.2 Employee hereby assigns to the Company all rights, title, and interest in and to any such work product.
+
+4. RETURN OF MATERIALS
+
+4.1 Upon termination of employment (for any reason), Employee shall immediately return all Company property, documents, files, records, and Confidential Information in Employee's possession.
+
+4.2 Employee shall not retain any copies, duplicates, reproductions, or excerpts of Confidential Information.
+
+5. NON-SOLICITATION
+
+5.1 For a period of {{non_solicitation_period}} following termination of employment, Employee shall not directly or indirectly solicit any employee or contractor of the Company to leave the Company's service.
+
+5.2 For a period of {{non_solicitation_period}} following termination of employment, Employee shall not directly or indirectly solicit any customer or client of the Company for the purpose of providing competing products or services.
+
+6. TERM
+
+6.1 This Agreement shall be effective as of the Effective Date and shall continue throughout Employee's employment and for a period of {{confidentiality_survival_period}} following the termination of employment, regardless of the reason for termination.
+
+7. REMEDIES
+
+7.1 Employee acknowledges that a breach of this Agreement may cause irreparable harm to the Company. The Company shall be entitled to seek injunctive relief and specific performance in addition to any other available legal or equitable remedies.
+
+7.2 Employee shall be liable for all costs and expenses, including reasonable attorney's fees, incurred by the Company in enforcing this Agreement.
+
+8. GOVERNING LAW
+
+8.1 This Agreement shall be governed by and construed in accordance with the laws of the State of {{governing_law_state}}.
+
+9. SEVERABILITY
+
+9.1 If any provision of this Agreement is found to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.
+
+10. ENTIRE AGREEMENT
+
+10.1 This Agreement constitutes the entire agreement between the parties regarding the subject matter hereof and supersedes all prior agreements and understandings.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+EMPLOYER:
+{{employer_name}}
+
+By: ____________________________
+Name: {{employer_signatory_name}}
+Title: {{employer_signatory_title}}
+Date: {{employer_signature_date}}
+
+EMPLOYEE:
+
+By: ____________________________
+Name: {{employee_name}}
+Date: {{employee_signature_date}}

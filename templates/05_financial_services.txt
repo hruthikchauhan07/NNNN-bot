@@ -1,0 +1,96 @@
+FINANCIAL SERVICES NON-DISCLOSURE AGREEMENT
+
+This Non-Disclosure Agreement ("Agreement") is entered into as of {{effective_date}} ("Effective Date"), by and between:
+
+DISCLOSING PARTY:
+{{disclosing_party_name}}, a {{disclosing_party_entity_type}} incorporated in the State of {{disclosing_party_state}}, with its registered office at {{disclosing_party_address}} ("Disclosing Party")
+
+RECEIVING PARTY:
+{{receiving_party_name}}, a {{receiving_party_entity_type}} incorporated in {{receiving_party_state}}, with its registered office at {{receiving_party_address}} ("Receiving Party")
+
+RECITALS
+
+WHEREAS, the Disclosing Party operates in the financial services industry and possesses sensitive financial, regulatory, and business information; and
+
+WHEREAS, the Disclosing Party wishes to disclose certain Confidential Information to the Receiving Party for the purpose of {{purpose_of_disclosure}}.
+
+NOW, THEREFORE, the parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" includes but is not limited to:
+(a) Financial data, reports, projections, and performance metrics;
+(b) Trading strategies, algorithms, and risk models;
+(c) Client portfolios, account information, and transaction data;
+(d) Regulatory filings, compliance reports, and audit findings;
+(e) Proprietary financial products and pricing methodologies;
+(f) M&A targets, valuations, and deal structures;
+(g) Internal policies, procedures, and organizational data;
+(h) Technology infrastructure and cybersecurity protocols.
+
+2. REGULATORY COMPLIANCE
+
+2.1 The Receiving Party acknowledges that Confidential Information may be subject to financial industry regulations including but not limited to:
+(a) Gramm-Leach-Bliley Act (GLBA);
+(b) Sarbanes-Oxley Act (SOX);
+(c) Securities and Exchange Commission (SEC) regulations;
+(d) Financial Industry Regulatory Authority (FINRA) rules;
+(e) Bank Secrecy Act (BSA) and Anti-Money Laundering (AML) regulations.
+
+2.2 The Receiving Party agrees to comply with all applicable financial regulations in its handling of Confidential Information.
+
+3. NON-DISCLOSURE OBLIGATIONS
+
+3.1 The Receiving Party shall:
+(a) Maintain Confidential Information in strict confidence;
+(b) Not trade on or otherwise use Confidential Information for any investment decisions (insider trading prohibition);
+(c) Not disclose Confidential Information without prior written consent;
+(d) Restrict access to authorized employees with a need-to-know basis;
+(e) Maintain information barriers (Chinese walls) where required by regulation.
+
+4. INSIDER TRADING PROHIBITION
+
+4.1 The Receiving Party acknowledges that Confidential Information may constitute Material Non-Public Information (MNPI) under federal securities laws. The Receiving Party agrees not to trade in any securities based on MNPI received under this Agreement.
+
+5. TERM
+
+5.1 This Agreement shall remain in effect for {{agreement_duration}} from the Effective Date.
+5.2 Confidentiality obligations shall survive for {{confidentiality_period}} following termination.
+
+6. SECURITY REQUIREMENTS
+
+6.1 The Receiving Party shall implement security controls consistent with financial industry best practices, including:
+(a) Encryption for data at rest and in transit;
+(b) Multi-factor authentication for system access;
+(c) Regular security assessments and penetration testing;
+(d) Audit logging of all access to Confidential Information.
+
+7. BREACH NOTIFICATION
+
+7.1 The Receiving Party shall notify the Disclosing Party within twenty-four (24) hours of any actual or suspected breach of this Agreement.
+
+8. GOVERNING LAW
+
+8.1 This Agreement shall be governed by the laws of the State of {{governing_law_state}}, specifically the State of New York.
+
+9. DISPUTE RESOLUTION
+
+9.1 Any dispute arising under this Agreement shall be resolved by binding arbitration administered by the American Arbitration Association in {{arbitration_location}}.
+
+IN WITNESS WHEREOF, the parties execute this Agreement as of the Effective Date.
+
+DISCLOSING PARTY:
+{{disclosing_party_name}}
+
+By: ____________________________
+Name: {{disclosing_party_signatory_name}}
+Title: {{disclosing_party_signatory_title}}
+Date: {{disclosing_party_signature_date}}
+
+RECEIVING PARTY:
+{{receiving_party_name}}
+
+By: ____________________________
+Name: {{receiving_party_signatory_name}}
+Title: {{receiving_party_signatory_title}}
+Date: {{receiving_party_signature_date}}

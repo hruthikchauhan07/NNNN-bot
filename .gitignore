@@ -1,0 +1,28 @@
+# Virtual environment
+nda_env/
+
+# Environment / secrets
+.env
+.env_keys
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Generated outputs
+*.pdf
+generated_nda.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

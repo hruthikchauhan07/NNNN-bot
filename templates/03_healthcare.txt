@@ -1,0 +1,89 @@
+UNILATERAL NON-DISCLOSURE AGREEMENT — HEALTHCARE
+
+This Non-Disclosure Agreement ("Agreement") is made effective as of {{effective_date}}, by and between:
+
+DISCLOSING PARTY:
+{{disclosing_party_name}}, a {{disclosing_party_entity_type}} with its principal office at {{disclosing_party_address}} ("Disclosing Party")
+
+RECEIVING PARTY:
+{{receiving_party_name}}, a {{receiving_party_entity_type}} with its principal office at {{receiving_party_address}} ("Receiving Party")
+
+RECITALS
+
+WHEREAS, the Disclosing Party is engaged in the healthcare industry and possesses proprietary information including patient care methodologies, pharmaceutical data, medical device specifications, and clinical research; and
+
+WHEREAS, the parties wish to explore a potential business relationship regarding {{purpose_of_disclosure}}; and
+
+WHEREAS, the Disclosing Party will need to disclose certain Confidential Information to the Receiving Party.
+
+NOW, THEREFORE, the parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" includes, but is not limited to:
+(a) Research and clinical trial data;
+(b) Drug formulations and pharmaceutical processes;
+(c) Medical device designs and specifications;
+(d) Patient care protocols and methodologies (de-identified);
+(e) Regulatory submissions and compliance documentation;
+(f) Healthcare IT systems and software;
+(g) Business strategies and financial data;
+(h) Vendor and supplier agreements.
+
+1.2 HIPAA Compliance. The Receiving Party acknowledges that certain Confidential Information may be subject to the Health Insurance Portability and Accountability Act (HIPAA). The Receiving Party agrees to comply with all applicable HIPAA requirements regarding Protected Health Information (PHI).
+
+1.3 Exclusions. Confidential Information does not include information that:
+(a) Becomes publicly available without breach of this Agreement;
+(b) Was in the Receiving Party's possession before disclosure;
+(c) Is independently developed without use of Confidential Information;
+(d) Is received from a third party without restriction.
+
+2. NON-DISCLOSURE OBLIGATIONS
+
+2.1 The Receiving Party shall:
+(a) Maintain Confidential Information in strict confidence;
+(b) Use Confidential Information solely for the Permitted Purpose;
+(c) Not disclose Confidential Information to third parties without prior written consent;
+(d) Limit access to authorized personnel who are bound by written confidentiality agreements;
+(e) Implement appropriate administrative, physical, and technical safeguards in compliance with healthcare regulations.
+
+3. REGULATORY COMPLIANCE
+
+3.1 The Receiving Party shall comply with all applicable federal, state, and local healthcare laws and regulations, including but not limited to HIPAA, HITECH Act, and FDA regulations.
+
+3.2 In the event of a data breach involving Confidential Information, the Receiving Party shall immediately notify the Disclosing Party within twenty-four (24) hours of discovering the breach.
+
+4. TERM
+
+4.1 This Agreement shall remain in effect for {{agreement_duration}} from the Effective Date.
+4.2 Confidentiality obligations shall survive for {{confidentiality_period}} following termination.
+
+5. RETURN OR DESTRUCTION
+
+5.1 Upon request or termination, the Receiving Party shall return or securely destroy all Confidential Information and provide written certification of destruction.
+
+6. GOVERNING LAW
+
+6.1 This Agreement shall be governed by the laws of the State of {{governing_law_state}}.
+
+7. REMEDIES
+
+7.1 The Disclosing Party shall be entitled to equitable relief, including injunction, for any breach of this Agreement.
+
+IN WITNESS WHEREOF, the parties execute this Agreement as of the Effective Date.
+
+DISCLOSING PARTY:
+{{disclosing_party_name}}
+
+By: ____________________________
+Name: {{disclosing_party_signatory_name}}
+Title: {{disclosing_party_signatory_title}}
+Date: {{disclosing_party_signature_date}}
+
+RECEIVING PARTY:
+{{receiving_party_name}}
+
+By: ____________________________
+Name: {{receiving_party_signatory_name}}
+Title: {{receiving_party_signatory_title}}
+Date: {{receiving_party_signature_date}}

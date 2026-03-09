@@ -1,0 +1,82 @@
+MUTUAL NON-DISCLOSURE AGREEMENT — BUSINESS PARTNERSHIP
+
+This Mutual Non-Disclosure Agreement ("Agreement") is entered into as of {{effective_date}}, by and between:
+
+FIRST PARTY:
+{{first_party_name}}, a {{first_party_entity_type}} organized under the laws of {{first_party_state}}, with offices at {{first_party_address}} ("First Party")
+
+SECOND PARTY:
+{{second_party_name}}, a {{second_party_entity_type}} organized under the laws of {{second_party_state}}, with offices at {{second_party_address}} ("Second Party")
+
+RECITALS
+
+WHEREAS, the Parties wish to explore a potential business partnership or collaboration relating to {{partnership_purpose}}; and
+
+WHEREAS, both Parties may exchange proprietary and confidential business information.
+
+NOW, THEREFORE, the Parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" means all non-public information disclosed by either Party, including:
+(a) Business plans, strategies, and financial information;
+(b) Customer and supplier information;
+(c) Products, services, and pricing;
+(d) Marketing and sales data;
+(e) Proprietary processes and methodologies;
+(f) Any information marked or identified as confidential.
+
+2. OBLIGATIONS
+
+2.1 Each Receiving Party shall:
+(a) Protect Confidential Information with reasonable care;
+(b) Use it only to evaluate the potential partnership;
+(c) Not disclose it to third parties without consent;
+(d) Limit internal access to those with a need to know.
+
+3. EXCLUSIONS
+
+3.1 Information is not confidential if it:
+(a) Is publicly available without fault of the Receiving Party;
+(b) Was known before disclosure;
+(c) Is independently developed;
+(d) Is received from a third party without restriction.
+
+4. TERM
+
+4.1 This Agreement is effective for {{agreement_duration}} from the Effective Date.
+4.2 Confidentiality obligations survive for {{confidentiality_period}} after termination.
+
+5. NO OBLIGATION
+
+5.1 Neither Party is obligated to enter into any further agreement.
+
+6. RETURN OF MATERIALS
+
+6.1 Upon termination, each Party shall return or destroy Confidential Information and certify compliance.
+
+7. GOVERNING LAW
+
+7.1 Governed by the laws of the State of {{governing_law_state}}.
+
+8. ENTIRE AGREEMENT
+
+8.1 This Agreement represents the entire understanding between the Parties regarding confidentiality.
+
+IN WITNESS WHEREOF, the Parties execute this Agreement.
+
+FIRST PARTY:
+{{first_party_name}}
+
+By: ____________________________
+Name: {{first_party_signatory_name}}
+Title: {{first_party_signatory_title}}
+Date: {{first_party_signature_date}}
+
+SECOND PARTY:
+{{second_party_name}}
+
+By: ____________________________
+Name: {{second_party_signatory_name}}
+Title: {{second_party_signatory_title}}
+Date: {{second_party_signature_date}}

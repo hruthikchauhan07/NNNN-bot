@@ -1,0 +1,112 @@
+MUTUAL NON-DISCLOSURE AGREEMENT — TECHNOLOGY PARTNERSHIP
+
+This Mutual Non-Disclosure Agreement ("Agreement") is made and entered into as of {{effective_date}} ("Effective Date"), by and between:
+
+PARTY A:
+{{party_a_name}}, a {{party_a_entity_type}} organized under the laws of {{party_a_state}}, with its principal place of business at {{party_a_address}} ("Party A")
+
+PARTY B:
+{{party_b_name}}, a {{party_b_entity_type}} organized under the laws of {{party_b_state}}, with its principal place of business at {{party_b_address}} ("Party B")
+
+(Each individually a "Party" and collectively the "Parties")
+
+
+RECITALS
+
+WHEREAS, the Parties wish to explore a potential technology partnership, joint development, or business collaboration regarding {{purpose_of_collaboration}}; and
+
+WHEREAS, during such discussions, each Party may disclose to the other certain confidential and proprietary information.
+
+NOW, THEREFORE, in consideration of the mutual promises contained herein, the Parties agree as follows:
+
+1. DEFINITION OF CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" means any and all non-public information disclosed by either Party (the "Disclosing Party") to the other Party (the "Receiving Party"), whether disclosed orally, in writing, electronically, or by other means, including but not limited to:
+
+(a) Software code, APIs, system architecture, and technical documentation;
+(b) Product roadmaps, feature plans, and development timelines;
+(c) Business plans, marketing strategies, and go-to-market plans;
+(d) Financial information, projections, and pricing models;
+(e) Customer data, user metrics, and market research;
+(f) Intellectual property, patents (pending or granted), and trade secrets;
+(g) Integration specifications, technical requirements, and compatibility data;
+(h) Any information designated as "Confidential" at the time of disclosure.
+
+1.2 Exclusions. Confidential Information does not include information that:
+(a) Is or becomes publicly available without breach of this Agreement;
+(b) Was in the Receiving Party's possession before disclosure;
+(c) Is independently developed by the Receiving Party;
+(d) Is received from a third party without restriction on disclosure.
+
+2. MUTUAL OBLIGATIONS
+
+2.1 Each Party, as a Receiving Party, agrees to:
+(a) Hold the Disclosing Party's Confidential Information in strict confidence;
+(b) Use Confidential Information solely for evaluating and pursuing the potential partnership;
+(c) Not disclose Confidential Information to third parties without prior written consent;
+(d) Limit access to employees and contractors with a need to know;
+(e) Protect Confidential Information with at least the same degree of care used for its own confidential information, but no less than reasonable care.
+
+3. PERMITTED DISCLOSURES
+
+3.1 A Receiving Party may disclose Confidential Information:
+(a) To its employees, officers, directors, and professional advisors who need to know such information, provided they are bound by written confidentiality obligations;
+(b) As required by law, regulation, or court order, provided the Receiving Party provides prompt notice to the Disclosing Party.
+
+4. INTELLECTUAL PROPERTY
+
+4.1 No License Granted. Nothing in this Agreement grants either Party a license or right to use the other Party's Confidential Information except as expressly set forth herein.
+
+4.2 Ownership. Each Party retains all rights, title, and interest in its own Confidential Information. No transfer of ownership or intellectual property rights occurs under this Agreement.
+
+5. TERM AND TERMINATION
+
+5.1 This Agreement shall remain in effect for {{agreement_duration}} from the Effective Date.
+
+5.2 Either Party may terminate this Agreement upon thirty (30) days' written notice.
+
+5.3 The confidentiality obligations shall survive termination for {{confidentiality_period}}.
+
+6. RETURN OF MATERIALS
+
+6.1 Upon termination or request, the Receiving Party shall return or destroy all Confidential Information and provide written certification.
+
+7. NO OBLIGATION
+
+7.1 Nothing in this Agreement obligates either Party to enter into any further agreement or business relationship.
+
+8. REMEDIES
+
+8.1 Each Party acknowledges that breach may cause irreparable harm. The non-breaching Party shall be entitled to equitable relief in addition to other remedies available at law.
+
+9. GOVERNING LAW
+
+9.1 This Agreement shall be governed by the laws of the State of {{governing_law_state}}.
+
+10. DISPUTE RESOLUTION
+
+10.1 Any dispute shall first be submitted to good-faith negotiation for thirty (30) days, followed by mediation and then binding arbitration if necessary.
+
+11. MISCELLANEOUS
+
+11.1 This Agreement constitutes the entire agreement between the Parties regarding confidentiality.
+11.2 This Agreement may be amended only in writing signed by both Parties.
+11.3 Neither Party may assign this Agreement without the other Party's written consent.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date.
+
+PARTY A:
+{{party_a_name}}
+
+By: ____________________________
+Name: {{party_a_signatory_name}}
+Title: {{party_a_signatory_title}}
+Date: {{party_a_signature_date}}
+
+PARTY B:
+{{party_b_name}}
+
+By: ____________________________
+Name: {{party_b_signatory_name}}
+Title: {{party_b_signatory_title}}
+Date: {{party_b_signature_date}}

@@ -1,0 +1,100 @@
+MULTILATERAL NON-DISCLOSURE AGREEMENT — CONSORTIUM / RESEARCH COLLABORATION
+
+This Multilateral Non-Disclosure Agreement ("Agreement") is made effective as of {{effective_date}} ("Effective Date"), by and among the following parties (each a "Party" and collectively the "Parties"):
+
+PARTY 1: {{party_1_name}}, {{party_1_entity_type}}, {{party_1_address}}
+PARTY 2: {{party_2_name}}, {{party_2_entity_type}}, {{party_2_address}}
+PARTY 3: {{party_3_name}}, {{party_3_entity_type}}, {{party_3_address}}
+[Additional parties as needed]
+
+RECITALS
+
+WHEREAS, the Parties wish to collaborate on a research and development project, consortium initiative, or multi-party venture regarding {{project_description}} ("Project"); and
+
+WHEREAS, each Party may disclose confidential and proprietary information to one or more of the other Parties.
+
+NOW, THEREFORE, the Parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" means any non-public information disclosed by any Party to one or more other Parties in connection with the Project, including:
+(a) Research data, experimental results, and scientific findings;
+(b) Technical specifications, designs, and engineering data;
+(c) Business plans, financial data, and commercial terms;
+(d) Intellectual property, patents, and trade secrets;
+(e) Project plans, milestones, and deliverables;
+(f) Any information marked "Confidential" by the Disclosing Party.
+
+2. MULTI-PARTY OBLIGATIONS
+
+2.1 Each Party, as a Receiving Party, agrees to:
+(a) Maintain Confidential Information received from any other Party in strict confidence;
+(b) Use Confidential Information solely for the purposes of the Project;
+(c) Not disclose Confidential Information to non-Party third parties without written consent of the Disclosing Party;
+(d) Share Confidential Information among other Parties to this Agreement only as necessary for the Project and only with prior notice to the Disclosing Party.
+
+2.2 Information Tracking. Each Party shall maintain records identifying which Confidential Information was received from which Disclosing Party.
+
+3. INTELLECTUAL PROPERTY
+
+3.1 Background IP. Each Party retains ownership of its pre-existing intellectual property.
+
+3.2 Foreground IP. Intellectual property developed jointly during the Project shall be owned in accordance with a separate IP Agreement to be executed by the Parties.
+
+3.3 No License. Except as expressly stated, no Party grants any license under its patents, copyrights, or other IP rights.
+
+4. PUBLICATION AND ACADEMIC USE
+
+4.1 If the Project involves academic or research institutions, each Party shall have the right to publish research findings subject to:
+(a) Thirty (30) days' prior review by all other Parties;
+(b) Removal of any other Party's Confidential Information;
+(c) Proper attribution and acknowledgment.
+
+5. ADDING OR REMOVING PARTIES
+
+5.1 Additional parties may join this Agreement by executing an Addendum signed by all existing Parties.
+
+5.2 Any Party may withdraw from this Agreement with sixty (60) days' written notice to all other Parties, provided that confidentiality obligations survive withdrawal.
+
+6. TERM
+
+6.1 This Agreement is effective for {{agreement_duration}} from the Effective Date or the duration of the Project, whichever is longer.
+6.2 Confidentiality obligations survive for {{confidentiality_period}} after termination or withdrawal.
+
+7. GOVERNING LAW
+
+7.1 This Agreement shall be governed by the laws of {{governing_law_jurisdiction}}.
+
+8. DISPUTE RESOLUTION
+
+8.1 Disputes between any Parties shall be resolved by:
+(a) Good-faith negotiation (30 days);
+(b) Mediation under mutually agreed rules;
+(c) Binding arbitration in {{arbitration_location}}.
+
+8.2 Disputes between individual Parties shall not affect the obligations of non-disputing Parties.
+
+9. MISCELLANEOUS
+
+9.1 This Agreement may be executed in multiple counterparts.
+9.2 No Party may assign its rights without written consent of all other Parties.
+
+IN WITNESS WHEREOF, the Parties execute this Agreement.
+
+PARTY 1: {{party_1_name}}
+By: ____________________________
+Name: {{party_1_signatory_name}}
+Title: {{party_1_signatory_title}}
+Date: {{party_1_signature_date}}
+
+PARTY 2: {{party_2_name}}
+By: ____________________________
+Name: {{party_2_signatory_name}}
+Title: {{party_2_signatory_title}}
+Date: {{party_2_signature_date}}
+
+PARTY 3: {{party_3_name}}
+By: ____________________________
+Name: {{party_3_signatory_name}}
+Title: {{party_3_signatory_title}}
+Date: {{party_3_signature_date}}

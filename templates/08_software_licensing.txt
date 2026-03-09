@@ -1,0 +1,68 @@
+MUTUAL NON-DISCLOSURE AGREEMENT — SOFTWARE LICENSING AND INTEGRATION
+
+This Mutual Non-Disclosure Agreement ("Agreement") is made as of {{effective_date}}, by and between:
+
+LICENSOR:
+{{licensor_name}}, a {{licensor_entity_type}} with offices at {{licensor_address}} ("Licensor")
+
+LICENSEE:
+{{licensee_name}}, a {{licensee_entity_type}} with offices at {{licensee_address}} ("Licensee")
+
+RECITALS
+
+WHEREAS, the Parties wish to explore a software licensing arrangement and/or technical integration involving {{software_description}}; and
+
+WHEREAS, both Parties will exchange proprietary technical and business information.
+
+NOW, THEREFORE, the Parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" includes:
+(a) Source code, object code, and software documentation;
+(b) API specifications, SDKs, and integration guidelines;
+(c) System architecture, database schemas, and network diagrams;
+(d) Security protocols, encryption methods, and vulnerability assessments;
+(e) Licensing terms, pricing models, and commercial proposals;
+(f) Performance benchmarks, test results, and quality metrics;
+(g) Product roadmaps and unreleased feature plans;
+(h) User data handling practices and privacy implementations.
+
+2. SOFTWARE-SPECIFIC PROVISIONS
+
+2.1 No Reverse Engineering. Neither Party shall reverse engineer, decompile, or disassemble any software or technology disclosed under this Agreement.
+
+2.2 No Competitive Use. Neither Party shall use technical Confidential Information to develop competing software or services.
+
+2.3 Beta/Pre-Release. Information about unreleased products disclosed under this Agreement is subject to heightened confidentiality obligations and shall not be disclosed to any third party under any circumstances.
+
+3. OBLIGATIONS
+
+3.1 Each Party shall:
+(a) Protect Confidential Information with the same care as its own, but no less than reasonable care;
+(b) Restrict access to authorized technical and business personnel;
+(c) Not copy software or technical materials beyond what is necessary for evaluation;
+(d) Maintain access logs for any provided development environments or test systems.
+
+4. TERM
+
+4.1 This Agreement is effective for {{agreement_duration}}.
+4.2 Confidentiality obligations survive for {{confidentiality_period}}.
+
+5. GOVERNING LAW
+
+5.1 Governed by the laws of the State of {{governing_law_state}}.
+
+IN WITNESS WHEREOF, the Parties execute this Agreement.
+
+LICENSOR: {{licensor_name}}
+By: ____________________________
+Name: {{licensor_signatory_name}}
+Title: {{licensor_signatory_title}}
+Date: {{licensor_signature_date}}
+
+LICENSEE: {{licensee_name}}
+By: ____________________________
+Name: {{licensee_signatory_name}}
+Title: {{licensee_signatory_title}}
+Date: {{licensee_signature_date}}

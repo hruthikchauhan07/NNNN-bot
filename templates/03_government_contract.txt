@@ -1,0 +1,83 @@
+MULTILATERAL NON-DISCLOSURE AGREEMENT — GOVERNMENT CONTRACT / PUBLIC-PRIVATE PARTNERSHIP
+
+This Multilateral Non-Disclosure Agreement ("Agreement") is made effective as of {{effective_date}}, by and among:
+
+GOVERNMENT ENTITY: {{government_entity_name}}, {{government_entity_address}}
+PRIME CONTRACTOR: {{prime_contractor_name}}, {{prime_contractor_entity_type}}, {{prime_contractor_address}}
+SUBCONTRACTOR(S): {{subcontractor_name}}, {{subcontractor_entity_type}}, {{subcontractor_address}}
+[Additional parties as applicable]
+
+(each a "Party" and collectively the "Parties")
+
+RECITALS
+
+WHEREAS, the Parties are involved in {{contract_description}} under Government Contract No. {{contract_number}}; and
+
+WHEREAS, the performance of this contract requires the exchange of sensitive and classified information among the Parties.
+
+NOW, THEREFORE, the Parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" includes:
+(a) Government-furnished information and data;
+(b) Contract specifications, requirements, and deliverables;
+(c) Technical data, engineering drawings, and system designs;
+(d) Testing data, evaluation results, and performance metrics;
+(e) Pricing information, cost proposals, and budget data;
+(f) Personnel information and security clearance data;
+(g) Controlled Unclassified Information (CUI) as defined by 32 CFR Part 2002.
+
+1.2 Classified Information. This Agreement does NOT cover classified information, which is subject to separate security agreements and applicable federal regulations.
+
+2. GOVERNMENT-SPECIFIC OBLIGATIONS
+
+2.1 Compliance. All Parties shall comply with applicable Federal Acquisition Regulation (FAR), Defense Federal Acquisition Regulation Supplement (DFARS), and agency-specific regulations.
+
+2.2 CUI Handling. Confidential Information designated as CUI shall be handled in accordance with NIST SP 800-171 requirements.
+
+2.3 FOIA. The Parties acknowledge that certain information may be subject to Freedom of Information Act (FOIA) requests. The Government Entity shall notify relevant Parties before responding to FOIA requests involving their Confidential Information.
+
+3. OBLIGATIONS
+
+3.1 Each Party shall:
+(a) Protect Confidential Information in accordance with government security requirements;
+(b) Limit access to personnel with appropriate clearances and need-to-know;
+(c) Not disclose Confidential Information to foreign nationals without authorization;
+(d) Report any security incidents to the Government Entity within twenty-four (24) hours.
+
+4. FLOW-DOWN REQUIREMENTS
+
+4.1 The Prime Contractor shall ensure all subcontractors are bound by confidentiality terms no less restrictive than this Agreement.
+
+5. TERM
+
+5.1 This Agreement is effective for the duration of the government contract plus {{confidentiality_period}} thereafter.
+
+6. GOVERNING LAW
+
+6.1 Governed by federal law and the laws of {{governing_law_state}}.
+
+7. DISPUTES
+
+7.1 Disputes involving the Government Entity shall be resolved pursuant to the Contract Disputes Act. Disputes between contractors shall be resolved by arbitration in {{arbitration_location}}.
+
+IN WITNESS WHEREOF, the Parties execute this Agreement.
+
+GOVERNMENT ENTITY: {{government_entity_name}}
+By: ____________________________
+Name: {{government_signatory_name}}
+Title: {{government_signatory_title}}
+Date: {{government_signature_date}}
+
+PRIME CONTRACTOR: {{prime_contractor_name}}
+By: ____________________________
+Name: {{prime_signatory_name}}
+Title: {{prime_signatory_title}}
+Date: {{prime_signature_date}}
+
+SUBCONTRACTOR: {{subcontractor_name}}
+By: ____________________________
+Name: {{sub_signatory_name}}
+Title: {{sub_signatory_title}}
+Date: {{sub_signature_date}}

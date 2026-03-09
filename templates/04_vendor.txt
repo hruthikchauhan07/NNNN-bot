@@ -1,0 +1,93 @@
+VENDOR NON-DISCLOSURE AGREEMENT
+
+This Vendor Non-Disclosure Agreement ("Agreement") is made and entered into as of {{effective_date}} ("Effective Date"), by and between:
+
+COMPANY:
+{{company_name}}, a {{company_entity_type}} organized under the laws of the State of {{company_state}}, with its principal place of business at {{company_address}} ("Company")
+
+VENDOR:
+{{vendor_name}}, a {{vendor_entity_type}} organized under the laws of {{vendor_state}}, with its principal place of business at {{vendor_address}} ("Vendor")
+
+RECITALS
+
+WHEREAS, the Company desires to engage the Vendor for {{vendor_services_description}}; and
+
+WHEREAS, in the course of providing such services, the Vendor may have access to confidential and proprietary business information of the Company.
+
+NOW, THEREFORE, in consideration of the business relationship between the parties, the parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" means any non-public information disclosed by the Company to the Vendor, including:
+
+(a) Business operations, processes, and strategies;
+(b) Financial information, pricing models, and cost structures;
+(c) Customer data, contact lists, and purchasing patterns;
+(d) Product specifications, designs, and prototypes;
+(e) Information systems, IT infrastructure, and security protocols;
+(f) Employee information and organizational data;
+(g) Any material provided under this Agreement or related service agreements.
+
+2. VENDOR OBLIGATIONS
+
+2.1 Non-Disclosure. The Vendor shall not disclose any Confidential Information to any third party without prior written authorization from the Company.
+
+2.2 Limited Use. The Vendor shall use Confidential Information solely for the purpose of providing the contracted services.
+
+2.3 Security Measures. The Vendor shall implement reasonable physical and digital security measures to protect all Confidential Information, including:
+(a) Encryption of electronic data in transit and at rest;
+(b) Access controls limiting information to authorized personnel;
+(c) Secure disposal of Confidential Information when no longer needed.
+
+2.4 Subcontractors. The Vendor shall not disclose Confidential Information to any subcontractor unless the subcontractor has signed a non-disclosure agreement with terms no less restrictive than this Agreement.
+
+3. DATA PROTECTION
+
+3.1 The Vendor shall comply with all applicable data protection and privacy laws, including CCPA, GDPR (if applicable), and any industry-specific regulations.
+
+3.2 The Vendor shall notify the Company within forty-eight (48) hours of any suspected or confirmed security incident involving Confidential Information.
+
+4. TERM AND TERMINATION
+
+4.1 This Agreement shall be effective from the Effective Date and shall continue for the duration of the vendor relationship plus {{confidentiality_period}} thereafter.
+
+4.2 Either party may terminate this Agreement with thirty (30) days' written notice, provided that confidentiality obligations shall survive termination.
+
+5. RETURN OF INFORMATION
+
+5.1 Upon termination of the vendor relationship or upon the Company's request, the Vendor shall:
+(a) Return all physical documents containing Confidential Information;
+(b) Permanently delete all electronic copies of Confidential Information;
+(c) Provide written certification of compliance within ten (10) business days.
+
+6. REMEDIES AND LIABILITY
+
+6.1 The Vendor acknowledges that breach of this Agreement may cause irreparable harm. The Company shall be entitled to equitable relief including injunction.
+
+6.2 The Vendor shall indemnify and hold harmless the Company from any losses, damages, or expenses arising from the Vendor's breach of this Agreement.
+
+7. GOVERNING LAW
+
+7.1 This Agreement shall be governed by the laws of the State of {{governing_law_state}}.
+
+8. ENTIRE AGREEMENT
+
+8.1 This Agreement constitutes the entire agreement between the parties regarding confidentiality and supersedes all prior agreements on this subject.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+COMPANY:
+{{company_name}}
+
+By: ____________________________
+Name: {{company_signatory_name}}
+Title: {{company_signatory_title}}
+Date: {{company_signature_date}}
+
+VENDOR:
+{{vendor_name}}
+
+By: ____________________________
+Name: {{vendor_signatory_name}}
+Title: {{vendor_signatory_title}}
+Date: {{vendor_signature_date}}

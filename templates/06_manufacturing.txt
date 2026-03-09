@@ -1,0 +1,71 @@
+MUTUAL NON-DISCLOSURE AGREEMENT — MANUFACTURING AND SUPPLY CHAIN
+
+This Mutual Non-Disclosure Agreement ("Agreement") is made as of {{effective_date}}, by and between:
+
+MANUFACTURER:
+{{manufacturer_name}}, a {{manufacturer_entity_type}} organized under the laws of {{manufacturer_state}}, with offices at {{manufacturer_address}} ("Manufacturer")
+
+SUPPLIER / PARTNER:
+{{partner_name}}, a {{partner_entity_type}} organized under the laws of {{partner_state}}, with offices at {{partner_address}} ("Partner")
+
+RECITALS
+
+WHEREAS, the Parties wish to explore a potential manufacturing, supply, or distribution relationship regarding {{product_description}}; and
+
+WHEREAS, both Parties may share proprietary manufacturing, product, and business information.
+
+NOW, THEREFORE, the Parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" includes:
+(a) Manufacturing processes, techniques, and proprietary methods;
+(b) Product formulations, specifications, and quality standards;
+(c) Supply chain data, supplier lists, and logistics information;
+(d) Pricing, cost structures, and margin information;
+(e) Product designs, prototypes, and samples;
+(f) Quality control procedures and testing data;
+(g) Regulatory certifications, safety data, and compliance records;
+(h) Tooling designs, molds, and fixtures.
+
+2. OBLIGATIONS
+
+2.1 Each Party shall:
+(a) Treat Confidential Information with the highest degree of care;
+(b) Use it only for evaluating or performing the business relationship;
+(c) Not reverse-engineer, disassemble, or analyze any samples or prototypes;
+(d) Not use Confidential Information to develop competing products;
+(e) Restrict access to employees directly involved in the project.
+
+3. SAMPLES AND PROTOTYPES
+
+3.1 Physical samples, prototypes, or tooling provided under this Agreement remain the property of the Disclosing Party and must be returned or destroyed upon request.
+
+3.2 No samples shall be provided to third parties for analysis or testing without prior written consent.
+
+4. QUALITY AND COMPLIANCE
+
+4.1 Neither Party shall use Confidential Information in a manner that would violate applicable manufacturing, safety, or environmental regulations.
+
+5. TERM
+
+5.1 This Agreement is effective for {{agreement_duration}} from the Effective Date.
+5.2 Confidentiality obligations survive for {{confidentiality_period}}.
+
+6. GOVERNING LAW
+
+6.1 Governed by the laws of {{governing_law_state}}.
+
+IN WITNESS WHEREOF, the Parties execute this Agreement.
+
+MANUFACTURER: {{manufacturer_name}}
+By: ____________________________
+Name: {{manufacturer_signatory_name}}
+Title: {{manufacturer_signatory_title}}
+Date: {{manufacturer_signature_date}}
+
+PARTNER: {{partner_name}}
+By: ____________________________
+Name: {{partner_signatory_name}}
+Title: {{partner_signatory_title}}
+Date: {{partner_signature_date}}
